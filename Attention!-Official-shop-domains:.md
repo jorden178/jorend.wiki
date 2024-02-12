@@ -1,0 +1,1 @@
+All other domains are a scam! Never  [bclub.cm](https://bclub.cm) DuckDuckGo or Google the shop name or you WILL get scammed by fake similar looking sites. No sales in ICQ, Jabber, Telegram or any other messenger.
